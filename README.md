@@ -72,10 +72,3 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-![](https://raw.githubusercontent.com/s163555/readme_stats/generated/overview.svg)
-![](https://raw.githubusercontent.com/s163555/readme_stats/generated/languages.svg)
-
-###
