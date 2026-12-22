@@ -13,11 +13,9 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=s163555.s163555&"  />
 </div>
 
-###
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/s163555/readme_stats/main/generated/overview.svg" alt="GitHub Stats Overview" />
-  <img src="https://raw.githubusercontent.com/s163555/readme_stats/main/generated/languages.svg" alt="GitHub Stats Languages" />
+  <img src="https://raw.githubusercontent.com/s163555/readme_stats/generated/overview.svg" alt="GitHub Stats Overview" />
+  <img src="https://raw.githubusercontent.com/s163555/readme_stats/generated/languages.svg" alt="GitHub Stats Languages" />
 </div>
 
 ###
