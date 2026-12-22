@@ -15,6 +15,13 @@
 
 ###
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/s163555/readme_stats/main/generated/overview.svg" alt="GitHub Stats Overview" />
+  <img src="https://raw.githubusercontent.com/s163555/readme_stats/main/generated/languages.svg" alt="GitHub Stats Languages" />
+</div>
+
+###
+
 <h1 align="center">hey there 👋</h1>
 
 ###
