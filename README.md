@@ -14,8 +14,10 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/s163555/readme_stats/generated/overview.svg" alt="GitHub Stats Overview" />
-  <img src="https://raw.githubusercontent.com/s163555/readme_stats/generated/languages.svg" alt="GitHub Stats Languages" />
+  <a href="https://github.com/s163555/readme_stats">
+    <img src="https://s163555.github.io/readme_stats/overview.svg" />
+    <img src="https://s163555.github.io/readme_stats/languages.svg" />
+  </a>
 </div>
 
 ###
