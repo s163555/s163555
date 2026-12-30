@@ -1,27 +1,3 @@
-<div align="center">
-  <a href="https://www.linkedin.com/in/jeppe-h-1710a6a6/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://discord.com/users/yeppe" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=s163555.s163555&"  />
-</div>
-
-<div align="center">
-  <a href="https://github.com/s163555/readme_stats">
-    <img src="https://s163555.github.io/readme_stats/overview.svg" />
-    <img src="https://s163555.github.io/readme_stats/languages.svg" />
-  </a>
-</div>
-
-###
-
 <h1 align="center">hey there 👋</h1>
 
 ###
@@ -78,4 +54,24 @@
 <p align="left">Altium Designer, KiCAD, LTspice, QSPICE, Silvaco TCAD, OpenSCAD, Fusion 360, KLayout, Nanofabrication and misc. laboratory work</p>
 
 ###
+<div align="center">
+  <a href="https://www.linkedin.com/in/jeppe-h-1710a6a6/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="https://discord.com/users/yeppe" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
+  </a>
+</div>
 
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=s163555.s163555&"  />
+</div>
+
+<div align="center">
+  <a href="https://github.com/s163555/readme_stats">
+    <img src="https://s163555.github.io/readme_stats/overview.svg" />
+    <img src="https://s163555.github.io/readme_stats/languages.svg" />
+  </a>
+</div>
